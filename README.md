@@ -131,6 +131,9 @@ Search Report/FB ] Records ]
 
 This project is a collaborative effort by a 6-member team as part of the **IBM SkillBuild – Agentic AI Certification**.  
 For educational purposes only.
+## 📚 Additional Learning Resources
+
+For learners interested in building similar AI-powered applications using RAG, LLMs, and agentic workflows, the IIT Bombay Certificate Program in Agentic AI offers a structured [agentic ai certification course](https://www.mygreatlearning.com/iit-bombay-certificate-in-agentic-ai) to further develop their knowledge and practical skills in Agentic AI.
 
 ## 🛡️ License
 
